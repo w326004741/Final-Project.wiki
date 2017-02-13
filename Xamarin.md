@@ -10,8 +10,7 @@ You can test everything your users can do, from pinching and swiping to double-t
 3.Upload your test suite and run it on thousands of real devices in the cloud.
 4.Analyze detailed reports with results, screenshots, and performance metrics.
 Technical Details：
-1.Use any device feature: (a)Change GPS location.
-                          (b)Activate device camera.
+1.Use any device feature: (a)Change GPS location.  (b)Activate device camera.
 ----------------------------------------------------------
 Xamarin Studio:
 https://www.xamarin.com/studio
