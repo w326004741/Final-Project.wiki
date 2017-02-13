@@ -12,7 +12,7 @@ You can test everything your users can do, from pinching and swiping to double-t
 Technical Details：
 1.Use any device feature: (a)Change GPS location.
                           (b)Activate device camera.
-－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－
+----------------------------------------------------------
 Xamarin Studio:
 https://www.xamarin.com/studio
 Extremely simple mode of operation, quickly create Android / IOS screen, providing many custom controls, rapid construction features.
