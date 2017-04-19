@@ -14,6 +14,10 @@
 
 ## Solution:
 
-1. Connect to the SQLite database and create tables in the database (**UserInfo.db3, Note.db3**).
+1. Connect to the SQLite database and create tables in the database：**UserInfo.db3, Note.db3**.
 
-2. Insert the required stored data in the tables. (**UserInfo.db3**: Id, UserName, Password, Major.  **Note.db3**: Id, Details, Time.)
+2. Insert the required stored data in the tables： **UserInfo.db3**: Id, UserName, Password, Major.  **Note.db3**: Id, Details, Time.  
+
+3. The output types are **Int** and **String**.
+
+4. Connect the database table to the desired function page.
