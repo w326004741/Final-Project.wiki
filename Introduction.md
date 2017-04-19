@@ -1,5 +1,4 @@
 
-***
 
 This is an APP called Timetable, using the Xamarin Studio android development environment.
 
