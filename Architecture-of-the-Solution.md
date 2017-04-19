@@ -1,1 +1,20 @@
-1
+## Overall Architecture:
+
+1. **C#**
+
+2. A total of 10 pages: **MainPage, FunctionPage, NotePage, UpdatePage, Monday-Friday Page, row_Course**.
+
+3. **SQLite Database**
+
+## Partial architecture：
+
+1. The MainPage are included: **Sign Up** and **Sign In**.
+
+2. The FunctionPage are included: **Watch Timetable, Make Notes, Update Information and Home.**
+
+## Solution:
+
+1. Connect to the SQLite database and create tables in the database (UserInfo.db3, Note.db3).
+
+2. Insert the required stored data in the tables. (**UserInfo.db3**: Id, UserName, Password, Major.  
+                                                   **Note.db3**: Id, Details, Time.)
