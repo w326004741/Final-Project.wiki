@@ -1,7 +1,7 @@
-This is a **single-user system**, which means that only one user can be used at a time.
+1. This is a **single-user system**, which means that only one user can be used at a time.
 
-System requirements are based on **Android operating system development**.
+2. System requirements are based on **Android operating system development**.
 
-The hardware requirements to run this system is required to have **200MB** of disk space for storage.
+3. The hardware requirements to run this system is required to have **200MB** of disk space for storage.
 
-Running on **android x86**.
+4. Running on **android x86**.
