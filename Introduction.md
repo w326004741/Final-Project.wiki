@@ -1,15 +1,15 @@
 
 
-This is an APP called Timetable, using the Xamarin Studio android development environment.
+This is an APP called **Timetable**, using the Xamarin Studio android development environment.
 
 
 
-This is a single-user system, which means that only one user can be used at a time.
+This is a **single-user system**, which means that only one user can be used at a time.
 
-There are no special rules and/or calculations related to the industry.
+There are **no** special rules and/or calculations related to the industry.
 
-The system does not currently generate web pages, printed reports, mail merge class files, only in Xamarin Studio generated android emulator.
+The system does **not** currently generate web pages, printed reports, mail merge class files, only in Xamarin Studio generated android emulator.
 
-The system does not currently need any static or dynamic updates to the site.
+The system does **not** currently need any static or dynamic updates to the site.
 
 The product currently only supports English.
