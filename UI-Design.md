@@ -1,1 +1,0 @@
-This week we have two UI interface design, the current completion of the login interface, the main interface after login there are still some problems to be resolved, as soon as possible to solve. The code currently designed has been uploaded. After completing these two interfaces, we will build the database as soon as possible so that we can do the work.
