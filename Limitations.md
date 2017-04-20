@@ -1,1 +1,1 @@
-1
+The App just owns one language, and only includes a small part of timetable of course.
