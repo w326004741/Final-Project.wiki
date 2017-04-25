@@ -23,4 +23,3 @@ SQLite advantage:
 
 6.Security.  SQLite database can implement independent transaction processing.
 
-![image-test](https://github.com/w326004741/Final-Project/blob/master/User%20Guide-FunctionPage.png)
