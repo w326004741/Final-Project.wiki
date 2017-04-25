@@ -1,4 +1,5 @@
 The entire APP consists of two main pages：**MainPage, FunctionPage.**
+![MainPage](https://github.com/w326004741/Final-Project/blob/master/User%20Guide-MainPage.png?raw=true)
 
 Two function buttons are designed in MainPage and navigate to the corresponding page: **Sign In, Sign Up**
  
