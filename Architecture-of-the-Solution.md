@@ -9,8 +9,10 @@
 ## Partial architecture：
 
 1. The MainPage are included: **Sign Up** and **Sign In**.
+![MainPage](https://github.com/w326004741/Final-Project/blob/master/User%20Guide-MainPage.png?raw=true)
 
 2. The FunctionPage are included: **Watch Timetable, Make Notes, Update Information and Home.**
+![FunctionPage](https://github.com/w326004741/Final-Project/blob/master/User%20Guide-FunctionPage.png?raw=true)
 
 ## Solution:
 
