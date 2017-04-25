@@ -1,4 +1,4 @@
-## We use the technology are:
+![image](http://www.gmit.ie/software-development/bachelor-science-computing-software-development)## We use the technology are:
            
 1. SQLite_net (SQLite Database)
 2. Xamarin.Android.Support.v4  (Xamarin Studio android App development packages)
