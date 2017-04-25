@@ -1,4 +1,4 @@
-![image](http://www.gmit.ie/software-development/bachelor-science-computing-software-development)## We use the technology are:
+## We use the technology are:
            
 1. SQLite_net (SQLite Database)
 2. Xamarin.Android.Support.v4  (Xamarin Studio android App development packages)
@@ -22,3 +22,5 @@ SQLite advantage:
 5.Multi-Language interface.  The SQLite database supports multilingual programming interfaces.
 
 6.Security.  SQLite database can implement independent transaction processing.
+
+![image-test](https://github.com/w326004741/Final-Project/blob/master/User%20Guide-FunctionPage.png)
